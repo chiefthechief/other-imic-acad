@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apply · IMIC International Academy</title>
+  <meta name="description" content="Apply to IMIC International Academy for yourself or your child. Three steps: the learner, how to reach you, then review and send.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,620;1,9..144,560&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="mark" aria-hidden="true">IIA</span>
+        <span class="brand-name">
+          <strong>IMIC International Academy</strong>
+          <small>Germany School of Languages</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="programmes.html">Programmes</a>
+        <a href="about.html">About</a>
+        <a href="apply.html" aria-current="page">Apply</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-gold header-cta" href="contact.html?intent=session">Book a free session</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="kicker">Apply</p>
+        <h1>Start your <em>application.</em></h1>
+        <p class="lede">Three short steps: who the learner is, how we should reply, then a review. Admissions reads every application. Fees and the class time are confirmed after this, not collected here.</p>
+      </div>
+    </section>
+    <div class="flag" aria-hidden="true"><span></span><span></span><span></span></div>
+
+    <section class="section">
+      <div class="wrap">
+        <p class="kicker">How admission works</p>
+        <h2>From first conversation to first lesson.</h2>
+        <div class="steps-quiet">
+          <p><strong>1 · Session</strong> Tell us the goal, the age, and Accra or online.</p>
+          <p><strong>2 · Level</strong> We suggest A1, A2, B1, or B2. There is no separate online test yet.</p>
+          <p><strong>3 · Start</strong> You choose a class time and pay the fee quoted in the session.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pull">
+      <div class="wrap form-wrap">
+        <div id="apply-success" class="success" hidden>
+          <h2>Your application is ready to send.</h2>
+          <p>WhatsApp or your email app should be open with the details filled in. Send that message to reach admissions. We store nothing on this website.</p>
+          <p><a class="text-link" href="programmes.html">Back to programmes</a></p>
+        </div>
+
+        <form id="application" class="form-card" novalidate>
+          <div class="progress" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p id="step-status" aria-live="polite"></p>
+          <p id="apply-error" class="form-error" role="alert" hidden></p>
+
+          <div data-step>
+            <h2 tabindex="-1">The learner</h2>
+            <div class="fields">
+              <fieldset class="field full plain">
+                <legend>Who is this application for?</legend>
+                <div class="choice-row">
+                  <label class="choice"><input type="radio" name="who" value="self" checked> Myself</label>
+                  <label class="choice"><input type="radio" name="who" value="child"> My child</label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="given">Given name</label>
+                <input id="given" name="given" autocomplete="given-name" required>
+              </div>
+              <div class="field">
+                <label for="surname">Surname</label>
+                <input id="surname" name="surname" autocomplete="family-name" required>
+              </div>
+              <div class="field">
+                <label for="dob">Date of birth <span class="hint">Required for a child, so we can place the group. Day, month, year.</span></label>
+                <input id="dob" name="dob" type="date" autocomplete="bday">
+              </div>
+              <div class="field">
+                <label for="goal">Goal</label>
+                <select id="goal" name="goal">
+                  <option value="study">Study in Germany</option>
+                  <option value="work">Work or training</option>
+                  <option value="family">Family relocation</option>
+                  <option value="language">German for its own sake</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="level">Level</label>
+                <select id="level" name="level">
+                  <option value="unsure">Not sure yet</option>
+                  <option value="a1">A1 · Foundation</option>
+                  <option value="a2">A2 · Daily use</option>
+                  <option value="b1">B1 · Practical</option>
+                  <option value="b2">B2 · Advanced</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="format">Format</label>
+                <select id="format" name="format">
+                  <option value="accra">In person in Accra</option>
+                  <option value="online">Online, live with an instructor</option>
+                  <option value="either">Either is fine</option>
+                </select>
+              </div>
+            </div>
+            <div class="actions">
+              <button class="btn btn-gold" type="button" data-dir="next">Continue</button>
+            </div>
+          </div>
+
+          <div data-step hidden>
+            <h2 tabindex="-1">How to reach you</h2>
+            <div class="fields">
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="phone">Phone or WhatsApp</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+              </div>
+              <div class="field" data-child hidden>
+                <label for="guardian">Parent or guardian</label>
+                <input id="guardian" name="guardian" autocomplete="name">
+              </div>
+              <div class="field" data-child hidden>
+                <label for="relationship">Relationship to the learner</label>
+                <input id="relationship" name="relationship" autocomplete="off">
+              </div>
+              <div class="field full">
+                <label for="note">Anything we should know <span class="hint">Optional. Age, timing, or a question.</span></label>
+                <textarea id="note" name="note"></textarea>
+              </div>
+            </div>
+            <div class="actions">
+              <button class="btn btn-line" type="button" data-dir="back">Back</button>
+              <button class="btn btn-gold" type="button" data-dir="next">Review</button>
+            </div>
+          </div>
+
+          <div data-step hidden>
+            <h2 tabindex="-1">Review and send</h2>
+            <dl class="review" id="review-list"></dl>
+            <p class="hint">Sending opens WhatsApp or your email app with this summary. This website does not store the application.</p>
+            <p>Questions about payment, online classes, or visas are answered on the <a class="text-link" href="programmes.html#questions">programmes page</a>.</p>
+            <div class="actions">
+              <button class="btn btn-line" type="button" data-dir="back">Back</button>
+              <button class="btn btn-gold" type="button" data-channel="whatsapp">Send on WhatsApp</button>
+              <button class="btn btn-dark" type="button" data-channel="email">Send by email</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="mark" aria-hidden="true">IIA</span>
+          <span class="brand-name"><strong>IMIC International Academy</strong></span>
+        </a>
+        <p>German courses from A1 to B2, in Accra and online, in partnership with IMIC e.V. Hamburg.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="apply.html">Apply</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Learn more</h2>
+        <ul>
+          <li><a href="contact.html?intent=session">Book a free session</a></li>
+          <li><a href="about.html#partner">Hamburg partner</a></li>
+          <li><a href="programmes.html#questions">FAQ</a></li>
+          <li><a href="contact.html#roles">Careers and corporate</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:info@imicacademyint.org">info@imicacademyint.org</a></li>
+          <li><a href="mailto:imicinternationalacademy@gmail.com">imicinternationalacademy@gmail.com</a></li>
+          <li><a href="https://wa.me/233591320653">WhatsApp +233 591 320 653</a></li>
+          <li><a href="tel:+233204880115">Phone +233 204 880 115</a></li>
+          <li><a href="tel:+233257066692">Phone +233 257 066 692</a></li>
+          <li>Julikart, Gbawe, Accra · Behind Victory Baptist Church</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap legal">
+      <span>© <span data-year>2026</span> IMIC International Academy. All rights reserved.</span>
+      <span>Germany School of Languages</span>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+  <script src="js/apply.js"></script>
+</body>
+</html>
